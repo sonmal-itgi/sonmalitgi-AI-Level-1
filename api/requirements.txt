@@ -1,0 +1,4 @@
+-r ../models/v9_medium_mirror/requirements.txt
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
